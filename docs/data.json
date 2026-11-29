@@ -1,47 +1,137 @@
 {
   "site_title": "Michael News",
-  "generated_at": "2026-11-28T03:54:07+00:00",
-  "count": 29,
+  "generated_at": "2026-11-29T03:02:31+00:00",
+  "count": 33,
   "items": [
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
-      "title_zh": "尼日利亚的\"最后的硬汉\"成为网络迷因",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "title_zh": "阿根廷阻止福克兰群岛石油钻探的投标被驳回",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T18:01:05+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "title_zh": "缅甸数十人死亡 对婚礼地点和学校的军事打击",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T16:53:20+00:00",
+      "summary": "A wedding venue in Myanmar's southern Shan state was hit by the strikes",
+      "summary_zh": "缅甸南部掸邦的一个婚礼场所被罢工击中"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "title_zh": "一个诊所正在提供重新评估ADHD和自闭症诊断,数百人对此感兴趣。",
+      "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T16:18:58+00:00",
+      "summary": "Johanna, 24, began questioning her ADHD diagnosis when she discovered it could act as a barrier to becoming a police officer",
+      "summary_zh": "24岁的Johanna开始质疑她的ADHD诊断 当她发现这可能会成为成为警察的障碍"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "title_zh": "阿富汗爆炸造成10名学生死亡,100多人受伤,",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T14:10:01+00:00",
+      "summary": "At least 10 students have been killed and 110 others have been injured following an explosion near a school in Afghanistan, a spokesperson has told the BBC.",
+      "summary_zh": "一名发言人告诉英国广播公司,阿富汗一所学校附近发生爆炸,至少10名学生丧生,110人受伤。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "title_zh": "OpenAI 反苏 苹果公司涉嫌窃取商业秘密",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T11:35:34+00:00",
+      "summary": "ChatGPT-maker OpenAI has counter-sued Apple, alleging that the iPhone maker stole trade secrets through a former employee.",
+      "summary_zh": "ChatGPT-maker OpenAI有反苏Apple,指称iPhone制造者通过前员工窃取商业秘密."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "title_zh": "在以色列袭击加沙医疗诊所时,",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T10:34:58+00:00",
+      "summary": "Médecins Sans Frontières says the number of its staff who have been killed in Gaza has risen to 17",
+      "summary_zh": "无国界医生组织说,在加沙被杀的工作人员人数已增至17人。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "title_zh": "澳大利亚摔跤手布朗森·里德38岁去世 WWE说",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T07:31:14+00:00",
+      "summary": "Professional wrestler Bronson Reed has died aged 38, World Wrestling Entertainment (WWE) has announced.",
+      "summary_zh": "职业摔跤运动员布朗森·里德逝世38岁 世界摔跤娱乐(WWE)宣布."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Eight killed in Peruvian military helicopter crash",
+      "title_zh": "8人死于秘鲁军用直升机坠毁",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T04:19:16+00:00",
+      "summary": "A Peruvian military helicopter crashed during a rescue mission",
+      "summary_zh": "一架秘鲁军用直升机在救援任务中坠毁"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "title_zh": "土耳其官员“破坏”支持反对的电视频道,",
+      "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T04:13:45+00:00",
+      "summary": "Cafer Mahiroğlu says Halk TV has been \"destroyed\" by Turkish authorities",
+      "summary_zh": "Cafer Mahiroğlu说Halk电视台被土耳其当局\"摧毁\","
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "title_zh": "两架美国航空公司的飞机在里根机场起飞前",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T01:31:28+00:00",
+      "summary": "A piece of aircraft is seen on the ground after two jets clipped wings at Reagan National Airport",
+      "summary_zh": "在里根国家机场的两架喷气机截断机翼后,地面上可以看到一架飞机。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Nigeria's acting legend who was loved across Africa and beyond",
+      "title_zh": "尼日利亚的演技传奇 在非洲各地受到爱戴",
       "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-28T01:20:35+00:00",
       "summary": "For generations of Nigerians, Pete Edochie was more than a celebrated actor.",
-      "summary_zh": "在几代尼日利亚人中,皮特·埃多奇不仅仅是一个被赞誉的演员."
+      "summary_zh": "在几代尼日利亚人中,皮特·埃多奇不仅仅是一个著名的演员."
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "title_zh": "\"Poison server\" Kenneth Law在法庭上向受害者家属道歉",
+      "title_zh": "\"Poison卖家\"肯尼斯法在法庭上向受害者家属道歉",
       "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-28T00:56:55+00:00",
       "summary": "The Canadian man who sold toxic chemicals through online suicide forums in 40 countries apologised in court to the families of the victims, saying he deeply regrets his actions and will never repeat them.",
-      "summary_zh": "通过40个国家的在线自杀论坛出售有毒化学品的加拿大人在法庭上向被害者家属道歉,说他对自己的行为深表遗憾,永远不会重演."
+      "summary_zh": "加拿大男子通过40个国家的网上自杀论坛出售有毒化学品,在法庭上向受害者家属道歉,说他对自己的行为深表遗憾,永远不会重演。"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "title_zh": "印度\"塔玛莎王后\"的粉丝为一场从未发生过的演出付出了代价",
+      "title_zh": "印度\"塔玛莎女王\"的粉丝们为一场从未发生的演出付出了代价",
       "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-28T00:50:11+00:00",
       "summary": "Vithabhai Narayangaonkar was a legend in Maharashtra's folk theatre",
-      "summary_zh": "Vithabhai Narayangaonkar是马哈拉施特拉邦民间剧院的传奇人物"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-      "title_zh": "一个诊所正在重新评估患有自闭症和自闭症的患者,但批评者担心这会加深耻辱感。",
-      "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T00:05:17+00:00",
-      "summary": "Johanna, 24, began questioning her ADHD diagnosis when she discovered it could act as a barrier to becoming a police officer",
-      "summary_zh": "24岁的Johanna 开始质疑她的ADHD诊断 当她发现这可以成为一名警官的障碍"
+      "summary_zh": "Vithabhai Narayangaonkar是马哈拉施特拉的民间戏剧家"
     },
     {
       "source": "BBC News",
@@ -51,27 +141,17 @@
       "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T23:02:35+00:00",
       "summary": "China's economic might is drowning out our voices, say activists and dissidents",
-      "summary_zh": "中国的经济实力正在淹没我们的声音, 说活动家和持不同政见者"
+      "summary_zh": "中国的经济实力正在淹没 我们的声音,说活动家和持不同政见者"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "title_zh": "西班牙首相和对手在最后投出选票",
+      "title_zh": "西班牙首相和对手在最后投票中聚集支持者",
       "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T21:55:53+00:00",
       "summary": "Pedro Sánchez accused his opponents of hurling insults and lies but his conservative rival has promised a new era of politics",
-      "summary_zh": "佩德罗·桑切斯指责他的对手 提出污辱和谎言 但他的保守对手 已经承诺进入一个新的政治时代"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "title_zh": "装有7 000吨柴油并拖出伊比萨的油轮",
-      "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T20:34:45+00:00",
-      "summary": "An official inspects the partially submerged tanker - the rescue operation is expected to be challenging",
-      "summary_zh": "一名官员检查了部分被淹没的油轮 -- -- 预计救援行动将面临挑战。"
+      "summary_zh": "Pedro Sánchez指责他的对手 侮辱和谎言, 但他的保守对手 已经承诺一个新的政治时代"
     },
     {
       "source": "BBC News",
@@ -81,37 +161,37 @@
       "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T20:06:31+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "title_zh": "厌倦了战争,但是没有退缩的迹象 基辅面临又一个受惩罚的冬天",
+      "title_zh": "厌倦战争,但没有退缩的迹象 基辅面临又一个惩罚性的冬天",
       "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T18:42:50+00:00",
       "summary": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "summary_zh": "厌倦了战争,但是没有退缩的迹象 基辅面临又一个受惩罚的冬天"
+      "summary_zh": "厌倦战争,但没有退缩的迹象 基辅面临又一个惩罚性的冬天"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "title_zh": "Zelensky在BBC的采访中批评了特朗普与普丁的友谊“离谱”",
+      "title_zh": "泽连斯基在BBC的采访中批评特朗普与普丁的友谊\"离奇\"",
       "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T18:00:40+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "title_zh": "肯尼亚末日邪教领袖又被判123起死亡",
+      "title_zh": "肯尼亚末日邪教领袖又被判123人死亡",
       "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T17:19:31+00:00",
       "summary": "The self-styled pastor was arrested in 2023 after the discovery of more than 400 bodies in shallow graves",
-      "summary_zh": "2023年在浅坟出土了400多具尸体后,自封的牧师被拘捕"
+      "summary_zh": "自封的牧师在2023年在浅坟发现400多具尸体后被捕."
     },
     {
       "source": "BBC News",
@@ -121,57 +201,27 @@
       "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T16:53:46+00:00",
       "summary": "Canada's top court has largely upheld a Quebec law banning public sector workers from wearing religious symbols, including the hijab and the cross.",
-      "summary_zh": "加拿大最高法院基本上维持魁北克法律,禁止公共部门工人穿戴宗教标志,包括头巾和十字架。"
+      "summary_zh": "加拿大最高法院基本上维持魁北克法律,禁止公共部门工人佩戴宗教标志,包括头巾和十字架。"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "title_zh": "严重的感恩节风暴使道路被淹,树木倒下",
+      "title_zh": "严重的感恩节风暴使道路淹没,树木倒塌",
       "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T16:46:47+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Brazil pushes back on Macron calling its meat 'doped'",
-      "title_zh": "巴西推回了Macron,称其肉\"被吃\"",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T15:54:15+00:00",
-      "summary": "The French president said he was proud to have led efforts to ban Brazilian meat products",
-      "summary_zh": "法国总统说,他自豪地领导了禁止巴西肉制品的努力"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
-      "title_zh": "阿姆斯特丹机场行李内发现的稀有乌龟",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T13:38:07+00:00",
-      "summary": "An official holds one of the seized Vallarta mud turtles - they are now receiving care at a specialised sanctuary",
-      "summary_zh": "一名官员扣押了被扣押的瓦拉尔塔泥龟中的一只——他们现在在一个专门的避难所接受护理."
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Millions of wives in South Asia unprotected from marital rape - study",
-      "title_zh": "南亚数以百万计的妻子没有受到婚内强奸的保护-研究",
+      "title_zh": "南亚数百万没有受到婚内强奸保护的妻子-研究",
       "link": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T08:13:43+00:00",
       "summary": "Millions of women and girls remain unprotected in South Asia because of inadequate laws to deal with marital rape",
-      "summary_zh": "在南亚,由于处理婚内强奸的法律不足,数百万妇女和女孩仍然得不到保护"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-      "title_zh": "意大利前警察局长拒绝了黑手党的死前调查指控",
-      "link": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T07:28:10+00:00",
-      "summary": "Gianni De Gennaro worked in the anti-mafia directorate and became police chief before he headed Italian defence company Finmeccanica, later renamed Leonardo",
-      "summary_zh": "吉安尼·德·根纳罗在反黑手党局工作,在领导意大利Finmecccanica国防公司之前成为了警察局长,后更名为Leonardo."
+      "summary_zh": "在南亚,由于处理婚内强奸的法律不足,数百万妇女和女童仍然得不到保护"
     },
     {
       "source": "BBC News",
@@ -181,47 +231,37 @@
       "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T06:09:31+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "title_zh": "在沙特阿拉伯境内,胡塞人的攻击考验着王国的安全形象",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T06:04:51+00:00",
-      "summary": "Houthis said they were responsible for an attack on an oil facility south of Riyadh on 3 October, one of a growing number",
-      "summary_zh": "Houthis说,他们应对10月3日对利雅得以南一个石油设施的袭击负责,这是越来越多的石油设施之一。"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-      "title_zh": "泽连斯基在BBC的采访中质疑\"放纵\"特朗普-普丁的友谊.",
+      "title_zh": "泽连斯基在BBC的采访中质疑特朗普-普丁的友谊\"离奇\"",
       "link": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-26T22:06:20+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-      "title_zh": "看着:屋顶被撕开,街道被水淹没,美国天气恶劣",
+      "title_zh": "当严酷天气袭击美国时,",
       "link": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-26T19:26:16+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
-      "title_zh": "观察:BBC对抗被怀疑向移民团伙提供小船的德国人",
+      "title_zh": "观察:BBC与涉嫌向移民团伙提供小船的德国男子对峙.",
       "link": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-26T05:00:27+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "NHKニュース",
@@ -231,13 +271,13 @@
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
       "published_at": "2026-08-08T14:17:32+00:00",
       "summary": "8日は北日本から西日本にかけての広い範囲で大気の状態が非常に不安定になり、「記録的短時間大雨」の気象防災速報があわせて7回発表されるなど局地的な大雨となりました。9日も大気の状態が非常に不安定になる見…",
-      "summary_zh": "8日,从北日本到西日本的气候非常不稳定,当地出现暴雨,如\"记录了短期暴雨\"的天气灾害预防报告. 似乎9天后大气状态非常不稳定......"
+      "summary_zh": "8日,北日本至西日本的气势非常不稳定,\"评分短时暴雨\"天气灾害预防报告等当地暴雨将7次宣布. 9号的大气层非常不稳定..."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "愛知県内で水難事故相次ぐ 2人死亡",
-      "title_zh": "爱知县两起死亡案",
+      "title_zh": "爱知县两人死亡",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
       "published_at": "2026-08-08T14:06:51+00:00",
       "summary": "",
@@ -247,37 +287,37 @@
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
-      "title_zh": "第13号 效果持续了很长一段时间. 15号勋的动向是什么?",
+      "title_zh": "第13号 效果持续了很长时间. 15号勋的动向是什么?",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
       "published_at": "2026-08-08T12:54:30+00:00",
       "summary": "大型で非常に強い台風13号は、沖縄本島の西の海上を進んでいます。沖縄・奄美では風や雨の影響が長時間続いていて、土砂災害などに厳重な警戒を続けてください。",
-      "summary_zh": "第13号大而很强的喇叭位于冲绳主岛的西海岸. 在冲绳和阿摩地,风雨的影响持续了很长一段时间,请继续受到泥沙灾害等严重警报."
+      "summary_zh": "大型且非常坚固的13号喇叭位于冲绳主岛的西海岸. 在冲绳和阿美,风雨的影响持续了很长时间,请继续严重警惕泥沙灾害."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
-      "title_zh": "一郎在水手OB的自家跑道比赛中的乐趣",
+      "title_zh": "一郎在水手比赛中的乐趣",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
       "published_at": "2026-08-08T11:55:50+00:00",
       "summary": "大リーグ、マリナーズなどで活躍し去年アメリカで野球殿堂入りしたイチローさんが、マリナーズの創設50周年を記念したOBによるホームラン競争に参加し、フェンスを越える当たりを連発して多くのファンをわかせま…",
-      "summary_zh": "去年曾是美国棒球会馆的一郎,活跃于大联盟会,船母会等,参加由OB举办的全垒打比赛,以配合船母会成立50周年."
+      "summary_zh": "去年曾是美国棒球馆的一郎,一直活跃于大联盟,船坞等赛事中,参加OB的全垒打比赛,共商船坞成立50周年."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
-      "title_zh": "10年前的熊本地震 在专家分析旁边的地震区",
+      "title_zh": "熊本地震发生于十年前的地震附近",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
       "published_at": "2026-08-08T11:53:49+00:00",
       "summary": "7月28日に発生した最大震度7の地震は、「日奈久断層帯」のうち、10年前の熊本地震の際に活動した場所と隣り合う領域がずれ動き、発生したとみられることが専門家の分析で分かりました。断層帯には割れ残ってい…",
-      "summary_zh": "地震发生于7月28日,有专家分析认为10年前熊本地震期间活跃地旁边的地区被转移. 断层区..."
+      "summary_zh": "地震发生于7月28日,专家分析认为10年前熊本地震期间活跃地点旁边的地区被转移. 断层区..."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
-      "title_zh": "橄榄球联盟 一名斐济选手去世 海特克传来",
+      "title_zh": "橄榄球联盟 1名斐济选手死于疑似中暑",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
       "published_at": "2026-08-08T11:29:37+00:00",
       "summary": "",
