@@ -1,187 +1,217 @@
 {
   "site_title": "Michael News",
-  "generated_at": "2026-11-30T03:24:10+00:00",
-  "count": 38,
+  "generated_at": "2026-12-01T10:49:36+00:00",
+  "count": 29,
   "items": [
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "Kim Jong Un to visit China, says state media",
-      "title_zh": "金正恩访问中国,",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T02:41:45+00:00",
-      "summary": "This would mark Kim's second visit to China this year",
-      "summary_zh": "这将是金今年第二次访问中国"
+      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+      "title_zh": "U2说前经理保罗·麦金尼斯的死是\"无法估量的损失\".",
+      "link": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T10:31:00+00:00",
+      "summary": "Paul McGuinness worked with U2 for more than three decades",
+      "summary_zh": "Paul McGuinness和U2合作了30多年"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
-      "title_zh": "观察:人民党声称在西班牙大选中获胜,",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "title_zh": "Nvidia是如何成为价值万亿的赚钱机器的",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T10:22:28+00:00",
+      "summary": "How Nvidia became a money-making machine worth trillions",
+      "summary_zh": "Nvidia是如何成为价值万亿的赚钱机器的"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "title_zh": "美国法官暂停处决胡德堡袭击者的计划",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T09:58:55+00:00",
+      "summary": "A US federal judge has ordered a pause in the execution of Fort Hood attacker Nidal Hasan, just days before he was scheduled to be killed by a military firing squad.",
+      "summary_zh": "一名美国联邦法官下令暂停对胡德堡攻击者尼达尔·哈桑的处决,就在他预定被一个军事行刑队杀死的前几天."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Anthropic says it has found potential flaws in encryption technology",
+      "title_zh": "Anthropic说它发现了加密技术的潜在缺陷",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T08:40:34+00:00",
+      "summary": "Anthropic says that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology.",
+      "summary_zh": "Anthropic说,它的最新模型之一在世界上一些最先进的加密技术中发现了潜在的缺陷."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "title_zh": "Nvidia的Huang面临国会的国家安全问题,",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T07:59:30+00:00",
+      "summary": "Jensen Huang is expected to face tough questions from Democrats and Republicans alike on Capitol Hill.",
+      "summary_zh": "Jensen Huang预计将在国会山面临民主党人和共和党人的难题。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "title_zh": "巴基斯坦要求Netflix封锁印度内容,",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T07:33:52+00:00",
+      "summary": "Netflix is at the centre of a tussle between Indian and Pakistani authorities",
+      "summary_zh": "Netflix是印度和巴基斯坦当局的中心"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+      "title_zh": "在澳大利亚有8人因据称协助逃犯枪杀警察而被捕",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T06:41:45+00:00",
+      "summary": "Freeman, also known as Desmond Filby, was shot dead in a stand-off with police in March",
+      "summary_zh": "弗里曼(Freeman),又名德斯蒙德·菲尔比(Desmond Filby),3月在与警察的对峙中被枪杀."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "title_zh": "以色列退役将领保护巴勒斯坦人免受西岸定居者袭击",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T06:12:20+00:00",
+      "summary": "Maj-Gen (retd) Amram Mitzna is part of a group of ex-Israeli military commanders helping to protect Palestinians in the West Bank",
+      "summary_zh": "Amram Mitzna是帮助保护西岸巴勒斯坦人的前以色列军事指挥官之一"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "title_zh": "洛杉矶是“威胁生命”的风暴和山洪的堡垒",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T02:05:08+00:00",
+      "summary": "Sandbags are stacked to prevent flooding ahead of the storm in Malibu, California",
+      "summary_zh": "沙袋堆积起来防止风暴前在加利福尼亚州马里布发生洪灾"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "title_zh": "丈夫在捕鱼时溺死一天后在悉尼发现的妇女和两个孩子的尸体",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T00:57:54+00:00",
+      "summary": "The woman's body was pulled from the water near Bundeena while two children were found dead in an apartment",
+      "summary_zh": "她的尸体被从Bundeena附近的水里拉出来 而两个孩子被发现死在一个公寓里"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "title_zh": "\"人们已经把它变成一个埃尔多拉多\": 内容创作者为何访问布基纳法索",
+      "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T00:40:19+00:00",
+      "summary": "Nigerian content creators Mena (left) and Afam (right) have made return trips to Burkina Faso",
+      "summary_zh": "尼日利亚内容创作者Mena(左)和Afam(右)前往布基纳法索"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "title_zh": "爱沙尼亚与俄罗斯的边境关闭给家庭带来了两难境地",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T22:03:24+00:00",
+      "summary": "Galina has children in the Russian city of St Petersburg",
+      "summary_zh": "加利纳在俄罗斯城市圣彼得堡有孩子"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+      "title_zh": "菲律宾前总统罗德里戈·杜特特为何在国际刑事法院受审?",
+      "link": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T20:30:14+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "title_zh": "瑞汉娜第一次在家中 说着\"恐怖\"驾车杀人",
+      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T20:25:07+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "title_zh": "黎巴嫩逮捕与化学武器袭击有关的叙利亚前通缉犯",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T19:37:09+00:00",
+      "summary": "Bassam al-Hassan, pictured here on an ID card, is wanted for crimes against humanity during Syria's Assad regime",
+      "summary_zh": "巴萨姆·哈桑(Bassam al-Hassan),在这张身份证上显示,在叙利亚阿萨德政权统治期间,因危害人类罪被通缉。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "What Spain's election means for Europe",
+      "title_zh": "西班牙的选举对欧洲的意义",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T19:23:04+00:00",
+      "summary": "Between them, the PP and the anti-immigration Vox won more than 48.6% of the vote",
+      "summary_zh": "在他们中间,人民党和反移民的Vox赢得了48.6%的选票"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "title_zh": "以色列新政府是重设的机会,",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T18:41:40+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Who are Spain's People's Party and what do they stand for?",
+      "title_zh": "西班牙人民党是谁,他们代表什么?",
+      "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T17:08:12+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "title_zh": "西班牙可能的新领导人视他为右派",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T15:36:37+00:00",
+      "summary": "Having led his People's Party (PP) to victory in Sunday's election, the only obstacle to Alberto Núñez Feijóo becoming prime minister is the party to his right, Vox.",
+      "summary_zh": "带领他的人民党(PP)在星期天的选举中取得胜利,成为总理的唯一障碍是他的右翼政党沃克斯."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "title_zh": "将金钟 乌恩访华设特朗普会议?.",
+      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T09:12:54+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "title_zh": "西班牙51年来第一次在权力中扮演极右视的角色",
       "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T02:40:09+00:00",
+      "published_at": "2026-11-30T06:03:19+00:00",
       "summary": "This video can not be played",
       "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "title_zh": "关于罗德里戈·杜特尔特的历史性国际刑事法院审判,你需要了解什么?",
-      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T02:00:50+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-      "title_zh": "\"我不会回去,我差点失去生命\": 幸存者讲述致命的加那利群岛过境",
-      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T00:01:40+00:00",
-      "summary": "As fireworks lit up the sky to welcome the New Year, Kaddy Jammeh was fighting for her life in the Atlantic Ocean.",
-      "summary_zh": "当烟火点亮天空迎接新年时,卡迪·贾梅在大西洋为生命而战."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "title_zh": "朝鲜烧烤热潮指战争和网络犯罪带来的现金流入",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T23:19:35+00:00",
-      "summary": "North Korean state media covered the opening of a new barbecue restaurant in the southwestern Sariwon city in October",
-      "summary_zh": "朝鲜国家媒体报导10月在西南沙里原市开设一家新的烧烤餐厅。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "title_zh": "Houthis说,他们攻击沙特天然气设施和吉达港",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T21:25:49+00:00",
-      "summary": "Yemen's Houthis said gas installations in Saudi Arabia's oil-rich eastern province were among targets of their latest strikes",
-      "summary_zh": "也门Houthis说,沙特阿拉伯东部省石油丰富的天然气设施是最近袭击的目标之一。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "title_zh": "Harry Styles在音乐会上从阳台摔下来后 扇子受伤了",
-      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T21:00:57+00:00",
-      "summary": "Harry Styles is in Australia for his Together, Together world tour",
-      "summary_zh": "Harry Styles在澳洲参加他的世界之旅"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "title_zh": "大约2000名移民从星期五起乘船抵达克里特,希腊官员说",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T17:36:28+00:00",
-      "summary": "Many migrants who arrived over the weekend were given temporary shelter at a gymnasium in Crete's capital, Heraklion",
-      "summary_zh": "许多周末抵达的移民在克里特省首府赫拉克里昂的一个体育馆获得临时住所。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "title_zh": "以色列领导人的对手讨论分歧,",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T14:47:03+00:00",
-      "summary": "Netanyahu (left) and Eisenkot (right) fought a bitterly contested election in Israel in October",
-      "summary_zh": "内塔尼亚胡(左)和艾森科特(右)于10月在以色列参加激烈竞争的选举"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "title_zh": "瑞士投票赞成放宽严格的武器出口规则",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T14:09:46+00:00",
-      "summary": "Supporters of the campaign say the arms industry is at risk if restrictions are not eased",
-      "summary_zh": "支持该运动的人说,如果不放松限制,武器工业将面临危险"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "title_zh": "Catherine在山上挑战时 偷听孩子的留言 抹掉眼泪",
-      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T12:45:33+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "title_zh": "海滩男孩联合创始人 迈克·洛夫去世85岁",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T10:50:34+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Why Spain's election is so important",
-      "title_zh": "为什么西班牙的选举如此重要",
-      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T08:41:47+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "title_zh": "Bondi海滩枪击英雄获澳大利亚最高勇气荣誉",
-      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T05:44:25+00:00",
-      "summary": "A Sydney man who disarmed one of the gunmen during the Bondi Beach attack in December last year has been awarded Australia's highest civilian bravery honour.",
-      "summary_zh": "一名在去年12月邦迪海滩袭击中解除枪手武装的悉尼男子,被授予澳大利亚最高平民英勇荣誉."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "title_zh": "Google 停止“非法建造”比利时AI数据中心",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T02:28:05+00:00",
-      "summary": "Google has halted what Belgian authorities called the \"illegal construction\" of an artificial intelligence (AI) data centre.",
-      "summary_zh": "Google阻止了比利时当局所谓的“非法建造”人工智能数据中心。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "title_zh": "台湾的反对派抵挡了北京批评家的统治",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T02:17:31+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "title_zh": "洛杉矶发生5.0级地震和多次余震",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T02:00:28+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-      "title_zh": "肯尼亚崛起的政治明星能否将受欢迎程度转变为总统竞选?",
-      "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T00:58:01+00:00",
-      "summary": "Edwin Sifuna, a first-term senator, is emerging as a potential presidential contender in next year's elections",
-      "summary_zh": "首届参议员Edwin Sifuna在明年的选举中,"
     },
     {
       "source": "BBC News",
@@ -190,126 +220,6 @@
       "title_zh": "观察:由于地震,飞行中止在洛杉矶机场降落",
       "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-29T00:15:37+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-      "title_zh": "改革还是撕毁承诺? 爱尔兰\"三锁\"上的一行解释",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T00:01:11+00:00",
-      "summary": "The Irish coalition government is seeking to reform the triple lock which governs how the country's defence forces can be deployed",
-      "summary_zh": "爱尔兰联合政府试图改革三重锁 制约着国防力量的部署"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "title_zh": "\"他们继续杀人\": 前总统谋杀案重开暴力毒品战争的记忆",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T23:14:55+00:00",
-      "summary": "Families of the thousands killed in Duterte's anti-drug campaign hope his ICC trial will bring accountability",
-      "summary_zh": "数以千计的Duterte反毒阵亡者的家属 希望他的ICC审判能带来责任"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "title_zh": "哥斯达黎加禁止联合国特别报告员进入该国获奖",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T20:57:51+00:00",
-      "summary": "Francesca Albanese received her honorary doctorate degree via video-link while sitting on the airport floor",
-      "summary_zh": "弗朗西斯卡 Albanese坐在机场楼层时通过视频链接获得名誉博士学位"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "title_zh": "梅西的感恩节游行 在历史性的推迟之后 返回了第100年",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T19:54:16+00:00",
-      "summary": "The 100th Macy's Thanksgiving Day Parade kicked off on Saturday after it was postponed for the first time ever because of the weather.",
-      "summary_zh": "第100届梅西感恩节游行在周六因天气原因被首次推迟后被踢出."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "title_zh": "阿根廷阻止福克兰群岛石油钻探的投标被驳回",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T18:01:05+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "title_zh": "缅甸数十人被杀 对婚礼地点和学校的军事打击",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T16:53:20+00:00",
-      "summary": "A wedding venue in Myanmar's southern Shan state was hit by the strikes",
-      "summary_zh": "缅甸南部掸邦的婚礼场地被罢工击中"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "title_zh": "阿富汗爆炸造成10名学生死亡,100多人受伤,",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T14:10:01+00:00",
-      "summary": "At least 10 students have been killed and 110 others have been injured following an explosion near a school in Afghanistan, a spokesperson has told the BBC.",
-      "summary_zh": "一名发言人告诉英国广播公司,阿富汗一所学校附近发生爆炸,至少10名学生丧生,110人受伤。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "title_zh": "OpenAI 反苏 苹果公司涉嫌窃取商业秘密",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T11:35:34+00:00",
-      "summary": "ChatGPT-maker OpenAI has counter-sued Apple, alleging that the iPhone maker stole trade secrets through a former employee.",
-      "summary_zh": "ChatGPT-maker OpenAI有反苏Apple,指称iPhone制造者通过前员工窃取商业秘密."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "title_zh": "在以色列袭击加沙医疗诊所时,",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T10:34:58+00:00",
-      "summary": "Médecins Sans Frontières says the number of its staff who have been killed in Gaza has risen to 17",
-      "summary_zh": "无国界医生组织说,在加沙被杀的工作人员人数已增至17人。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "title_zh": "澳大利亚摔跤手布朗森·里德38岁去世 WWE说",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T07:31:14+00:00",
-      "summary": "Professional wrestler Bronson Reed has died aged 38, World Wrestling Entertainment (WWE) has announced.",
-      "summary_zh": "职业摔跤运动员布朗森·里德逝世38岁 世界摔跤娱乐(WWE)宣布."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "title_zh": "印度\"塔玛莎女王\"的粉丝们为一场从未发生过的演出付出了代价",
-      "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T00:50:11+00:00",
-      "summary": "Vithabhai Narayangaonkar was a legend in Maharashtra's folk theatre",
-      "summary_zh": "Vithabhai Narayangaonkar是马哈拉施特拉的民间戏剧家"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "title_zh": "严重的感恩节风暴使道路淹没,树木倒塌",
-      "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T16:46:47+00:00",
       "summary": "This video can not be played",
       "summary_zh": "无法播放此视频"
     },
