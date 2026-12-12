@@ -1,87 +1,157 @@
 {
   "site_title": "Michael News",
-  "generated_at": "2026-12-11T11:33:25+00:00",
-  "count": 39,
+  "generated_at": "2026-12-12T11:51:23+00:00",
+  "count": 38,
   "items": [
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "title_zh": "黄庭坚的证言令美国立法者愤怒,",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T11:15:53+00:00",
-      "summary": "Nvidia boss Jensen Huang has received fierce criticism from across the political divide following his latest appearance before US lawmakers.",
-      "summary_zh": "Nvidia Boss Jensen Huang最近在美国立法者面前露面,"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "title_zh": "特朗普祝贺以色列新总理艾森科特,",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T09:53:07+00:00",
-      "summary": "US President Donald Trump has congratulated Gadi Eisenkot on becoming Israel's new prime minister, after Eisenkot won enough support from Israeli MPs to form a government on Thursday.",
-      "summary_zh": "美国总统唐纳德·特朗普祝贺加迪·艾森科特成为以色列新任总理,此前艾森科特赢得了以色列国会议员足够的支持,于星期四组建了政府."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "title_zh": "研究人员告诉BBC为什么他想要揭露移民系统的安全缺陷",
-      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T09:45:23+00:00",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "title_zh": "\"这是一个灾难\": 塞尔维亚炸药厂发生爆炸",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T11:33:13+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-      "title_zh": "那个女人在说前妻的纹身是她逼她穿的",
-      "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T08:58:59+00:00",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "title_zh": "加沙医生拯救在以色列空袭中死亡的母亲的婴儿",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T11:25:39+00:00",
+      "summary": "The baby has been transferred to a neonatal intensive care unit",
+      "summary_zh": "婴儿已转到新生儿特别护理室"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "title_zh": "Ryanair和Jet2被575 000名乘客的数据破解击中",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T11:14:55+00:00",
+      "summary": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
+      "summary_zh": "Ryanair和Jet2是最近受到网络安全事件袭击的公司之一,其中客户数据被泄露。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "title_zh": "Gotye起诉Doechii 从某人的样本 我曾经知道",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T07:42:08+00:00",
+      "summary": "Doechii (R) thanked Gotye at the Grammys for allowing her to sample his 2012 hit song",
+      "summary_zh": "Doechii(R)感谢格莱美乐队的Gotye允许她抽取他的2012年命中歌曲"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "title_zh": "乌克兰和俄罗斯表示支持特朗普支持的圣诞节和新年停火.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T06:02:14+00:00",
+      "summary": "US President Donald Trump held phone calls with the leaders of Russia and Ukraine",
+      "summary_zh": "美国总统唐纳德·特朗普与俄罗斯和乌克兰领导人通了电话"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "title_zh": "参议院通过经费法案 避免美国政府关闭",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T03:54:14+00:00",
+      "summary": "The US Senate has voted to approve a spending package, helping avert a government shutdown ahead of the holidays.",
+      "summary_zh": "美国参议院已投票批准一揽子开支计划,"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "title_zh": "尼日利亚的‘Obient'运动能否将网络能量再次转化为政治力量?",
+      "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T03:26:49+00:00",
+      "summary": "Peter Obi, 65, is running for president in Nigeria for the second time after finishing third in 2023",
+      "summary_zh": "彼得·奥比(Peter Obi,65岁)在2023年完成第三名后第二次竞选尼日利亚总统."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "title_zh": "在密尔沃基清真寺的“针对穆斯林社区的攻击”中,1人死亡",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T01:25:30+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "title_zh": "杀害丈夫的妇女冒充女儿越狱. 后来她消失了",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T00:32:35+00:00",
+      "summary": "Jessica Lancini's change of hair colour may be helping her evade authorities following her escape from prison",
+      "summary_zh": "Jessica Lancini换发色 可能帮助她越狱后逃避当局"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "title_zh": "加拿大的卡尼和印度的莫迪是如何修复断裂的纽带的",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T23:37:14+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "title_zh": "街童说在K流行9年后 感觉很老了 尽管都不到30岁",
+      "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T23:09:01+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "title_zh": "Harry Meghan和前总理的护照 似乎暴露在违反规定的情况下",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T20:56:01+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "title_zh": "厄立特里亚威胁英国对签证禁令采取“对等措施”",
+      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T19:32:10+00:00",
+      "summary": "Eritrea has warned it will have \"no option\" but to take \"reciprocal measures\" following the UK's decision to stop its nationals visiting the country.",
+      "summary_zh": "厄立特里亚警告说,在英国决定停止其国民访问该国之后,它将\"别无选择\",而是采取\"对等措施\"."
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "title_zh": "厄立特里亚人逃到山上,因为军事要求加紧",
+      "title_zh": "厄立特里亚人逃到山上,因为军事召唤加强了",
       "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T08:02:42+00:00",
+      "published_at": "2026-12-11T18:56:18+00:00",
       "summary": "All Eritreans spend their last year of school receiving military training",
       "summary_zh": "所有厄立特里亚人在最后一学年接受军事训练"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "title_zh": "美国封锁时古巴人的心理健康",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T06:03:06+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Africa's $10bn startup boom in question as firms close shop",
-      "title_zh": "公司关门时,非洲10bn的起步繁荣",
-      "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T04:57:17+00:00",
-      "summary": "At its peak, Twiga Foods handled 12,000 deliveries daily across 12 Kenyan cities moving two million kilograms of produce and goods per day",
-      "summary_zh": "在高峰期,Twiga食品公司每天在12个肯尼亚城市运送12 000个货物,每天运送200万公斤的农产品和货物"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "title_zh": "谁是达里奥·阿莫代的时代人物?",
-      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T04:44:15+00:00",
-      "summary": "Time magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.",
-      "summary_zh": "\"时代\"杂志将人工智能(AI)巨型Anthropic的首席执行官达里奥·阿莫代(Dario Amodei)命名为\"2026年人物\"."
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "title_zh": "拿破仑剑的售价是316万欧元 但必须永远留在法国",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T17:48:41+00:00",
+      "summary": "Napoleon's sword, which he was said to have carried into battle at Marengo in 1800",
+      "summary_zh": "拿破仑的剑,据说他于1800年在马伦戈(马伦戈)的战斗中携带了这把剑."
     },
     {
       "source": "BBC News",
@@ -89,19 +159,79 @@
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "title_zh": "马尔代夫在斯里兰卡引发洪灾后遭到旋风鞭打",
       "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T04:17:38+00:00",
+      "published_at": "2026-12-11T17:03:26+00:00",
       "summary": "Maldivian authorities have warned people to stay away from coastlines",
       "summary_zh": "马尔代夫当局警告民众远离海岸线,"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "title_zh": "Anthony Albanese在高调网络攻击后,",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T03:11:04+00:00",
-      "summary": "Australia's biggest supermarket chain, Woolworths, has been offline for four days",
-      "summary_zh": "澳大利亚最大的连锁超市伍尔沃斯 已经下线四天了"
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "title_zh": "基辅汽车炸弹袭击现场,乌克兰军事首领丧生",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T16:43:48+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "title_zh": "在德国树林里发现的28,000欧元",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T15:11:21+00:00",
+      "summary": "Children in Germany have been allowed to keep gold jewellery worth more than €28,500 (£23,800) after police spent six months trying to find the owner, local authorities said.",
+      "summary_zh": "地方当局说,德国儿童在警方花了六个月时间寻找店主后,获准保留价值超过28 500欧元(23 800英镑)的黄金珠宝。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+      "title_zh": "Lyse Doucet: Ousted和反对,内塔尼亚胡已经在策划他的复辟",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T13:18:53+00:00",
+      "summary": "The political actor who's dominated and divided Israel for decades no longer has the main role on the stage.",
+      "summary_zh": "几十年来主导和分裂以色列的政治角色不再在舞台上扮演主要角色."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "title_zh": "在日本动物园死了一个年纪大的猴子",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T12:32:25+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "title_zh": "特朗普祝贺以色列新总理艾森科特,",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T11:40:39+00:00",
+      "summary": "US President Donald Trump has congratulated Gadi Eisenkot on becoming Israel's new prime minister, after he won enough support from Israeli MPs to form a government on Thursday.",
+      "summary_zh": "美国总统唐纳德·特朗普祝贺加迪·艾森科特在周四获得以色列议员足够支持组建政府后,成为以色列新任总理."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "title_zh": "观察:研究员告诉BBC为何要揭露移民系统的安全缺陷.",
+      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T09:45:23+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "title_zh": "那女人用她前妻的名字去除纹身 说是他逼她的",
+      "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T08:58:59+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
@@ -111,7 +241,7 @@
       "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-11T00:57:03+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
@@ -121,17 +251,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-11T00:42:04+00:00",
       "summary": "Bangladesh relies heavily on water from the Ganges - known locally as the Padma - for agriculture",
-      "summary_zh": "孟加拉国严重依赖恒河水 -- -- 当地称为帕德马 -- -- 用于农业"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "title_zh": "Gadi Eisenkot是以色列新总理,",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T00:12:22+00:00",
-      "summary": "The former military chief will lead the most diverse coalition in Israel's history",
-      "summary_zh": "前军事长官将领导以色列历史上最多样化的联盟"
+      "summary_zh": "孟加拉国严重依赖恒河水 -- -- 当地称为帕德马 -- -- 用于农业。"
     },
     {
       "source": "BBC News",
@@ -141,17 +261,17 @@
       "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-10T23:43:05+00:00",
       "summary": "Free skier Eileen Gu has come under fire in China for her response to the fatal assault of Liang Jie Cai in New York",
-      "summary_zh": "自由滑雪运动员 Eileen 顾中正对纽约的梁杰蔡的致命一击做出回应"
+      "summary_zh": "自由滑雪运动员Eileen 顾中山因对纽约梁杰蔡的致命袭击做出回应而遭枪击"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
-      "title": "Looking back at the career of American Pie singer Don McLean",
-      "title_zh": "回顾美国派歌手唐·麦克莱恩的生平",
-      "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T22:16:10+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "title_zh": "巴基斯坦警方表示,",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T22:23:13+00:00",
+      "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to try to travel to the US but were rumbled after several revealed they knew little about the sport.",
+      "summary_zh": "巴基斯坦警方逮捕了六名男子,"
     },
     {
       "source": "BBC News",
@@ -161,167 +281,37 @@
       "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-10T22:12:55+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-      "title_zh": "校对:Soup",
-      "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T21:37:53+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "title_zh": "戴安娜公主580万美元的\"复仇礼服\"买家透露",
+      "title_zh": "戴安娜公主580万美元的\"复仇礼服\"的买家透露",
       "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-10T21:05:53+00:00",
       "summary": "Museo de la Moda (Fashion Museum) in Santiago, Chile, has been revealed as the buyer of the \"revenge dress\" worn by Diana, Princess of Wales, three decades ago.",
-      "summary_zh": "智利圣地亚哥时装博物馆(Museo de la Moda (Fashion Museum))被揭穿为三十年前威尔士公主戴安娜所穿\"复仇服\"的买家."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "title_zh": "AI公司希望澳大利亚改变版权法,",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T19:28:58+00:00",
-      "summary": "Elton John has warned the Australian government not to weaken copyright laws",
-      "summary_zh": "Elton John警告澳大利亚政府不要削弱版权法"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "title_zh": "乌克兰对俄罗斯城市Taganrog的罢工,",
-      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T19:23:11+00:00",
-      "summary": "Nine people are still unaccounted for, Governor Yuri Slyusar (left) said on Thursday",
-      "summary_zh": "九人仍然下落不明,尤里·斯柳萨尔州长(左)星期四说"
+      "summary_zh": "在智利圣地亚哥的Museo de la Moda(时装博物馆)被披露为三十年前威尔士公主戴安娜所穿的\"复仇服\"的买家."
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "title_zh": "特朗普总统现在是联邦调查局的特别探员. 这是什么意思?",
+      "title_zh": "特朗普总统现在是联邦调查局的特工 这是什么意思?",
       "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-10T18:59:39+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "title_zh": "Carney说,加拿大一直在悄悄地建立有史以来第一个外国间谍服务机构。",
+      "title_zh": "卡尼说,加拿大一直在悄悄地建立有史以来第一个外国间谍服务机构",
       "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-10T18:01:01+00:00",
       "summary": "Canada has been quietly building and operating a foreign intelligence network and will consider legislation next year to expand its powers, Prime Minister Mark Carney has revealed.",
-      "summary_zh": "加拿大一直在悄悄地建立和运营一个外国情报网络,并将考虑明年立法来扩大其权力,马克·卡尼总理透露了这一点."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "title_zh": "纽约市市长Mamdani为回应地铁攻击道歉,",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T17:31:39+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "How much crime is there on the New York City subway?",
-      "title_zh": "纽约市地铁有多少犯罪?",
-      "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T16:46:44+00:00",
-      "summary": "The death of Liang Jie Cai, a 42-year-old Chinese immigrant who was attacked by three people in a New York City subway station, has led to a renewed focus on crime in the city's transit system.",
-      "summary_zh": "42岁华人移民被纽约市地铁站3人袭击后被梁杰蔡相继死亡,导致市内中转系统重新关注犯罪."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "title_zh": "德国极右派的AFD在东方的新势力能做什么?.",
-      "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T16:12:12+00:00",
-      "summary": "In the halls of a German regional parliament, history was made on Tuesday morning and it was, at times, chaos.",
-      "summary_zh": "在德意志地区议会的大厅里,历史是星期二上午所成,有时是混乱的."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "title_zh": "ChatGPT点 男人在谈论科技支持时中风了",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T16:09:02+00:00",
-      "summary": "An AI chatbot spotted signs a 60-year-old man was having a stroke and urged him to seek medical attention during an unrelated chat about tech support.",
-      "summary_zh": "一名AI聊天员发现一名60岁男子中风,敦促他在一次与技术支持无关的谈话中寻求医疗照顾。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "title_zh": "\"现实生活中的楚门秀\"的主题说,电视恶作剧让他愤怒而尴尬.",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T15:21:37+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-      "title_zh": "普京说,对东乌克兰的征服“无法生存”,俄罗斯人问战争何时会结束。",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T13:44:50+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "此视频无法播放"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "title_zh": "新加坡昌吉机场被窃旅客170万人次数据.",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T11:25:53+00:00",
-      "summary": "The airport sees about six million passengers every month",
-      "summary_zh": "机场每月有六百万乘客"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "title_zh": "联邦调查局局长Kash Patel 不事先通知俄罗斯访问,美国证实",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T11:20:41+00:00",
-      "summary": "Kash Patel held talks in Moscow during a visit which was not confirmed ahead of time",
-      "summary_zh": "Kash Patel在一次访问中在莫斯科举行了会谈,但未事先证实"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "title_zh": "肯尼亚的资本在2027年4月时,",
-      "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T11:18:16+00:00",
-      "summary": "Nairobi residents tend to fill jerry cans when the water is turned so they have supplies for the week",
-      "summary_zh": "内罗毕居民往往在水翻后填满Jerry罐头,因此他们有一周的补给"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "title_zh": "为什么这个超级厄尔尼诺 对我们不断变化的气候提出了新的问题",
-      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T00:27:23+00:00",
-      "summary": "Why this super El Niño is raising new questions about our changing climate",
-      "summary_zh": "为什么这个超级厄尔尼诺 对我们不断变化的气候提出了新的问题"
+      "summary_zh": "加拿大一直在悄悄地建立和运行一个外国情报网络,明年将考虑立法以扩大其权力,马克·卡尼总理透露了这一点。"
     },
     {
       "source": "NHKニュース",
@@ -331,13 +321,13 @@
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
       "published_at": "2026-08-08T14:17:32+00:00",
       "summary": "8日は北日本から西日本にかけての広い範囲で大気の状態が非常に不安定になり、「記録的短時間大雨」の気象防災速報があわせて7回発表されるなど局地的な大雨となりました。9日も大気の状態が非常に不安定になる見…",
-      "summary_zh": "8日,从北日本到西日本的气候非常不稳定,当地出现暴雨,如\"记录了短期暴雨\"的天气灾害预防报告. 似乎9天后大气状态非常不稳定......"
+      "summary_zh": "8日,从北日本到西日本的气势非常不稳定,是\"评分短时暴雨\"的气象灾害预防报告等当地暴雨. 9号的大气层非常不稳定..."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "愛知県内で水難事故相次ぐ 2人死亡",
-      "title_zh": "爱知县两起死亡案",
+      "title_zh": "爱知县两人死亡",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
       "published_at": "2026-08-08T14:06:51+00:00",
       "summary": "",
@@ -347,37 +337,37 @@
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
-      "title_zh": "第13号 效果持续了很长一段时间. 15号勋的动向是什么?",
+      "title_zh": "第13号 这种效应持续了很长时间. 15号勋的动向是什么?",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
       "published_at": "2026-08-08T12:54:30+00:00",
       "summary": "大型で非常に強い台風13号は、沖縄本島の西の海上を進んでいます。沖縄・奄美では風や雨の影響が長時間続いていて、土砂災害などに厳重な警戒を続けてください。",
-      "summary_zh": "第13号大而很强的喇叭位于冲绳主岛的西海岸. 在冲绳和阿摩地,风雨的影响持续了很长一段时间,请继续受到泥沙灾害等严重警报."
+      "summary_zh": "大型且非常坚固的13号勋位位于冲绳主岛的西海岸. 在冲绳和阿美,风雨的影响持续了很长时间,请继续严重警惕泥沙灾害."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
-      "title_zh": "一郎在水手OB的自家跑道比赛中的乐趣",
+      "title_zh": "一郎在水手比赛中的乐趣",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
       "published_at": "2026-08-08T11:55:50+00:00",
       "summary": "大リーグ、マリナーズなどで活躍し去年アメリカで野球殿堂入りしたイチローさんが、マリナーズの創設50周年を記念したOBによるホームラン競争に参加し、フェンスを越える当たりを連発して多くのファンをわかせま…",
-      "summary_zh": "去年曾是美国棒球会馆的一郎,活跃于大联盟会,船母会等,参加由OB举办的全垒打比赛,以配合船母会成立50周年."
+      "summary_zh": "去年曾是美国棒球馆的一郎,一直活跃于大联盟,船坞等赛事中,参加OB的全垒打比赛,共商船坞成立50周年."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
-      "title_zh": "10年前的熊本地震 在专家分析旁边的地震区",
+      "title_zh": "熊本地震发生于十年前的地震附近",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
       "published_at": "2026-08-08T11:53:49+00:00",
       "summary": "7月28日に発生した最大震度7の地震は、「日奈久断層帯」のうち、10年前の熊本地震の際に活動した場所と隣り合う領域がずれ動き、発生したとみられることが専門家の分析で分かりました。断層帯には割れ残ってい…",
-      "summary_zh": "地震发生于7月28日,有专家分析认为10年前熊本地震期间活跃地旁边的地区被转移. 断层区..."
+      "summary_zh": "地震发生于7月28日,专家分析认为10年前熊本地震期间活跃地点旁边的地区被转移. 断层区..."
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
-      "title_zh": "橄榄球联盟 一名斐济选手去世 海特克传来",
+      "title_zh": "橄榄球联盟 1名斐济选手死于疑似中暑",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
       "published_at": "2026-08-08T11:29:37+00:00",
       "summary": "",
