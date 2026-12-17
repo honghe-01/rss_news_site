@@ -1,17 +1,247 @@
 {
   "site_title": "Michael News",
-  "generated_at": "2026-12-16T09:50:46+00:00",
-  "count": 38,
+  "generated_at": "2026-12-17T02:21:05+00:00",
+  "count": 35,
   "items": [
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "title_zh": "两首好听的歌,一首熟悉的曲子 和一万元的纠纷",
+      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:51:07+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "title_zh": "科维德10岁时中断了拉迪卡的学业. 五年了,她有没有赶上?",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:42:43+00:00",
+      "summary": "Radhika Kumari has completed Class 10 but struggles to read even basic words in Hindi",
+      "summary_zh": "Radhika Kumari已经完成了10年级,"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "title_zh": "雇佣非洲年轻人为中国玩家玩电子游戏",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:28:36+00:00",
+      "summary": "Online gaming has exploded in popularity across Africa in recent years - and it is now proving to be a way of earning money.",
+      "summary_zh": "网络游戏近年来在非洲各地流行,"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "title_zh": "四名联合国维和人员在叙利亚南部被以色列炮火打死,",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:00:52+00:00",
+      "summary": "Wounded Nepalese peacekeepers were transported to Israeli hospitals for treatment",
+      "summary_zh": "受伤的尼泊尔维和人员被送往以色列医院治疗"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "title_zh": "布莱尔渴望与普京建立关系,",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "summary": "Vladimir Putin and Tony Blair outside Downing Street in 2000",
+      "summary_zh": "弗拉基米尔·普京和托尼·布莱尔 2000年在唐宁街外"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "title_zh": "由俄罗斯培养的弱势女孩毒死乌克兰的士兵",
+      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:30:57+00:00",
+      "summary": "Luring soldiers with the prospect of a so-called date is seen as a new type of sabotage by Ukrainian authorities",
+      "summary_zh": "乌克兰当局将诱使有所谓日期的士兵视为一种新型破坏行为"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "title_zh": "拉脱维亚保安因为俄罗斯间谍而入狱",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T22:15:30+00:00",
+      "summary": "Igors Andrejevs was sentenced at Riga City Court on Wednesday",
+      "summary_zh": "伊戈尔斯·安德列耶夫斯星期三在里加市法院被判刑"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "title_zh": "美国最高法院审查E Jean Carroll对特朗普的判决",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:50:42+00:00",
+      "summary": "E Jean Carroll is an American journalist, author, and former advice columnist",
+      "summary_zh": "E Jean Carroll是一位美国记者、作家和前咨询专栏作家。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "title_zh": "BBC校验了闭路电视录像 显示纽约地铁袭击前的瞬间",
+      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:30:21+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "title_zh": "数百万迁徙的君主蝴蝶来到墨西哥",
+      "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:19:43+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "title_zh": "亚历克斯·普雷蒂死时被指控的美国移民特工继续逃避逮捕",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T19:26:16+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "title_zh": "美国检察官重新对演员Timothy Busfield提出性虐待儿童的指控",
+      "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T18:10:29+00:00",
+      "summary": "Prosecutors in the US state of New Mexico have re-filed charges against Emmy-winning actor Timothy Busfield, months after a judge dismissed similar counts.",
+      "summary_zh": "美国新墨西哥州的检察官在一名法官驳回类似指控数月后,再次对获奖演员蒂莫西·布斯菲尔德提出指控."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "title_zh": "佛罗里达夫妇在宠物浣熊 杀死婴儿在托儿所。",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T17:46:06+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "title_zh": "古巴说,它在圣诞节前释放了700多名囚犯。",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T17:45:34+00:00",
+      "summary": "Relatives of prisoners at La Lima prison in Havana were seen arriving on Tuesday to welcome them when they were released",
+      "summary_zh": "我们看到哈瓦那La Lima监狱的囚犯亲属于星期二抵达,迎接他们获释"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "title_zh": "以色列总理谴责“种族主义”在反政府抗议中攻击阿拉伯人的行为。",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T16:02:12+00:00",
+      "summary": "Thousands of people took part in an anti-government protest in Tel Aviv on Saturday night",
+      "summary_zh": "数以千计的民众参加了在特拉维夫的反政府抗议活动,"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "title_zh": "前高德曼·萨克斯银行家在美国因贿赂加纳官员入狱十年",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T15:46:04+00:00",
+      "summary": "Prosecutors said Asante Kwaku Berko, a US citizen, used his position at Goldman Sachs to cheat the system and enrich himself",
+      "summary_zh": "检察官说,美国公民Asante Kwaku Berko利用他在高盛的职位欺骗了这个系统,并丰富了自己。"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "title_zh": "美国特使Kushner和Witkoff出席最大的乌克兰-俄罗斯囚犯交换会",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:22:58+00:00",
+      "summary": "Witkoff (left) and Kushner (right) speak to reporters as they arrive in Belarus on Wednesday",
+      "summary_zh": "Witkoff(左)和Kushner(右)星期三抵达白俄罗斯时与记者交谈"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "title_zh": "法国全国拉力党对参加奥斯威辛集中营幸存者纪念活动的计划提出批评",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:21:56+00:00",
+      "summary": "Ginette Kolinka was born into a Jewish family in Paris and was deported with members of her family in 1944",
+      "summary_zh": "吉内特·科林卡出生于巴黎的一个犹太家庭,1944年与家人一起被驱逐."
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "title_zh": "前俄亥俄州传教士因在海地对儿童实施性虐待被判处33年徒刑",
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T13:27:46+00:00",
+      "summary": "Jeriah Mast pictured in 2019 after his sentencing for separate child sex offences against two boys in Ohio",
+      "summary_zh": "Jeriah Mast于2019年在俄亥俄州因针对两名男孩的单独儿童性犯罪被判刑后,"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "title_zh": "印度西孟加拉邦被困矿工家庭的“痛苦等待”",
+      "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T11:44:47+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "title_zh": "特朗普关闭G20峰会 说普京想要交易,但泽连斯基没有",
       "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:49:23+00:00",
+      "published_at": "2026-12-16T10:02:36+00:00",
       "summary": "This video can not be played",
       "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "title_zh": "卡加梅因为制裁卢旺达新任矿业部长而回击欧盟",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T07:38:40+00:00",
+      "summary": "Kagame said the sanctioned minister had not done anything wrong",
+      "summary_zh": "卡加梅说被制裁的部长没有做错什么"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "title_zh": "黎巴嫩政府承诺解除真主党武装,",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T06:09:13+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "title_zh": "在肯尼亚吃炭疽感染的河马肉后死了5人",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T05:41:11+00:00",
+      "summary": "The outbreak in the coastal town of Kilifi began more than a week ago",
+      "summary_zh": "沿海城镇Kilifi的爆发始于一周多前"
     },
     {
       "source": "BBC News",
@@ -20,8 +250,8 @@
       "title_zh": "复仇者末日:回顾潘·马维尔狂欢重聚",
       "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T04:54:22+00:00",
-      "summary": "'Stupefying new nadir for Marvel' and 'the worst film in Marvel's history' are the critics' harsh verdicts of the much-anticipated Avengers crossover",
-      "summary_zh": "\"为玛尔维尔刺杀新尼迪尔\"和\"玛尔维尔历史上最糟糕的电影\"是批评者们对期待已久的复仇者交叉的严厉判决."
+      "summary": "This video can not be played",
+      "summary_zh": "无法播放此视频"
     },
     {
       "source": "BBC News",
@@ -52,266 +282,6 @@
       "published_at": "2026-12-16T00:23:55+00:00",
       "summary": "Warning: This story contains descriptions readers may find distressing",
       "summary_zh": "警告: 这个故事包含了描述 读者可能会发现令人痛苦"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "title_zh": "俄国和乌克兰开始最大的战俘交换",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T21:32:38+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "title_zh": "看到莱昂纳多·达·芬奇的\"最后的晚餐\" 变得更容易,但更贵",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T19:32:53+00:00",
-      "summary": "The Italian museum that houses Leonardo da Vinci's The Last Supper has announced it will increase daily admission by 200, while ticket prices are set to rise by two-thirds.",
-      "summary_zh": "收藏Leonardo da Vinci's The Last Supper的意大利博物馆宣布,它每天会增加200人,同时票价预计会上涨三分之二."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "title_zh": "特朗普同意在BBC诽谤案中宣誓回答问题.",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T18:22:58+00:00",
-      "summary": "A trial date for the case has been set for 3 May 2027 in Florida",
-      "summary_zh": "该案的审判日期定为2027年5月3日,地点在佛罗里达州"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "title_zh": "Anthropic说,",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T18:02:43+00:00",
-      "summary": "The singularity – a hypothetical moment at which technology becomes more intelligent than humans – has arrived, according to Jack Clark, the British co-founder of the AI giant Anthropic.",
-      "summary_zh": "根据AI巨型Anthropic的英国联合创始人杰克·克拉克(Jack Clark)的说法,奇特性 — — 一个技术变得比人类更聪明的假设时刻 — — 已经到来."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "title_zh": "观察:乌克兰-俄罗斯大交换囚犯的人群越界",
-      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T17:42:03+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "title_zh": "联合国谴责造成近300人死亡的海地袭击",
-      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T17:32:27+00:00",
-      "summary": "Thousands have fled the area where the security operation unfolded",
-      "summary_zh": "数以千计的人逃离了安全行动展开的地区"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "title_zh": "AFD 首要计划办公室从东德州组织“移民”",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T17:02:38+00:00",
-      "summary": "Ulrich Siegmund took office last week at the end of an AfD minority government",
-      "summary_zh": "乌尔里希·西格蒙德上星期在阿夫达少数民族政府结束后上任."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "title_zh": "比利时确认袭击与刚果民主共和国总统有联系的房屋",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T16:49:17+00:00",
-      "summary": "Félix Tshisekedi was not personally implicated in the complaint",
-      "summary_zh": "Félix Tshisekedi没有亲自参与申诉"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "title_zh": "欧洲对无纳萨或SpaceX派宇航员前往太空的方案的投票",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T16:49:01+00:00",
-      "summary": "The idea is to send European astronauts into space and eventually to the Moon independently of Nasa and SpaceX",
-      "summary_zh": "想法是将欧洲宇航员送入太空,最终在Nasa和SpaceX之外独立前往月球."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "title_zh": "以色列和欧盟的顶尖外交官们承诺修复紧张的关系",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T14:46:47+00:00",
-      "summary": "EU foreign policy chief Kaja Kallas is the first foreign dignitary to visit Israel since the new government took power",
-      "summary_zh": "欧盟外交政策首脑Kaja Kallas是新政府执政以来第一位访问以色列的外国知名人士。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "title_zh": "纽约肯尼迪机场飞机尾巴截断3人受伤",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T12:51:18+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "title_zh": "南非最高法院在对同意的具有里程碑意义的裁决中废除了强奸法。",
-      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:32:52+00:00",
-      "summary": "South Africa has persistently high levels of sexual violence",
-      "summary_zh": "南非性暴力发生率居高不下"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "title_zh": "最高法院要求秘密提交印度航空公司坠毁报告",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:29:12+00:00",
-      "summary": "The Air India plane to London crashed shortly after taking off from the Ahmedabad airport last June",
-      "summary_zh": "印度航空公司飞往伦敦的飞机 在去年六月从艾哈迈达巴德机场起飞后不久坠毁"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "title_zh": "委内瑞拉赦免因政治抗议而被拘留的1000多人。",
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:21:45+00:00",
-      "summary": "Many of those released were reunited with their families in Caracas",
-      "summary_zh": "释放的许多人在加拉加斯与家人团聚"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "title_zh": "南非诗人获奖者瓦利·塞罗特逝世,享年82岁.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:19:06+00:00",
-      "summary": "Wally Serote was named South Africa's third poet laureate in 2018",
-      "summary_zh": "沃利·塞罗特于2018年被命名为南非第三位诗人获奖者."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "title_zh": "西孟加拉邦地雷爆炸后大规模搜查行动",
-      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:15:07+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "title_zh": "86岁的美国明星Dionne Warwick宣布退役",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:08:09+00:00",
-      "summary": "US singer Dionne Warwick has announced her retirement from performing after 66 years.",
-      "summary_zh": "美国歌手迪翁内·沃里克宣布66年后退出演出."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "title_zh": "俄克拉荷马州警方在暴力交通停止后 退出了",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T11:00:17+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "title_zh": "加纳有争议反LGBT法案首发总统批准",
-      "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T07:53:08+00:00",
-      "summary": "Several African countries have cracked down on LGBT rights in recent years",
-      "summary_zh": "一些非洲国家近年来对LGBT权利进行了批判。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "title_zh": "\"有些我不喜欢\":20国集团领导人的特朗普",
-      "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T07:42:28+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "title_zh": "\"亚马逊守护者\" - 酋长Raoni Metuktire去世94岁",
-      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T04:14:31+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "How India became the world's 'protest capital'",
-      "title_zh": "印度是如何成为世界的“最神圣的首都”,",
-      "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T00:31:52+00:00",
-      "summary": "Supporters of the Cockroach Janta Party (CJP) wave national flags in Mumbai after education minister Dharmendra Pradhan resigned in July",
-      "summary_zh": "在教育部长Dharmendra Pradhan于7月辞职后,"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "title_zh": "恩维迪亚丑闻会帮助对手的芯片制造者吗?",
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T00:03:13+00:00",
-      "summary": "Nivdia boss Jensen Huang has been questioned by lawmakers on Capitol Hill",
-      "summary_zh": "Nivdia老板Jensen Huang 被国会山的议员们审问了"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "title_zh": "一名男孩杀害了一个女孩,然后以精神错乱为由被无罪释放。 现在她妈妈正在起诉",
-      "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-14T23:08:01+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "title_zh": "20国集团峰会上的外交与特朗普品牌冲突",
-      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-14T21:38:18+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "title_zh": "在图片中:拉各斯举办宠物嘉年华竞拍吉尼斯世界纪录",
-      "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-14T14:56:59+00:00",
-      "summary": "Pet ownership has been growing in West Africa in recent years",
-      "summary_zh": "近年来,西非的宠物所有权一直在增长"
     },
     {
       "source": "NHKニュース",
