@@ -1,303 +1,313 @@
 {
   "site_title": "Michael News",
-  "generated_at": "2026-12-17T02:21:05+00:00",
-  "count": 35,
+  "generated_at": "2026-12-18T01:29:15+00:00",
+  "count": 36,
   "items": [
     {
       "source": "BBC News",
       "source_lang": "en",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:42:48+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:34:48+00:00",
+      "summary": "Inés Mendoza said she had been required to watch videos involving abuse and assault",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:32:48+00:00",
+      "summary": "A sample of some of the organisations that have been affected by confirmed cyber attacks since November 1",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:17:57+00:00",
+      "summary": "Loretta Gaius, who lost her uncle, is now living with her family at a displacement camp in Gashishi",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:02:50+00:00",
+      "summary": "Amazon and Walmart are promoting their faster delivery services",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T23:57:19+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T23:22:33+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T22:13:02+00:00",
+      "summary": "Spanish police were sent to Vox headquarters by EU prosecutors early on Thursday",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T20:51:07+00:00",
+      "summary": "Images from the scene show emergency workers moving buckets of debris",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T17:46:04+00:00",
+      "summary": "Nigeria has long struggled with an unreliable electricity supply",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T16:38:34+00:00",
+      "summary": "Jamaica will receive funding for climate mitigation after the devastation of Hurricane Melissa in 2025",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T15:55:52+00:00",
+      "summary": "The Israeli government advanced plans for 30 homes in the new settlement of Emek Dotan (file photo)",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T15:54:00+00:00",
+      "summary": "As many as 163,000 young people left the island between 2011 and 2024",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:55:05+00:00",
+      "summary": "Volodymyr Zelensky has decried Donald Trump's suggestion that he does not want an end to the war with Russia while Moscow does as \"nonsense\".",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:42:20+00:00",
+      "summary": "The fire began on the tanker near the Bab al-Mandab Strait that separates Djibouti and Yemen",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:03:48+00:00",
+      "summary": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T13:52:29+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:55:51+00:00",
+      "summary": "File photo of children in a classroom in Sweden",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T11:20:14+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T10:12:48+00:00",
+      "summary": "An official portrait of Mitch McConnell has been unveiled at the US Capitol as the longest-serving Senate party leader in history prepares to retire after more than four decades in Congress.",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T07:58:48+00:00",
+      "summary": "Wayne Brown has been the mayor of Auckland since 2022",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T07:52:54+00:00",
+      "summary": "This video can not be played",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T06:05:08+00:00",
+      "summary": "A former US Marine has been extradited from Australia to the US, his wife says, over allegations he illegally trained Chinese fighter pilots.",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "title_zh": "（未翻译/翻译失败）",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T02:00:49+00:00",
+      "summary": "Sam Wood found fame during the 2015 season of The Bachelor in Australia",
+      "summary_zh": "（未翻译/翻译失败）"
+    },
+    {
+      "source": "BBC News",
+      "source_lang": "en",
       "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "title_zh": "两首好听的歌,一首熟悉的曲子 和一万元的纠纷",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T01:51:07+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "title_zh": "科维德10岁时中断了拉迪卡的学业. 五年了,她有没有赶上?",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T01:42:43+00:00",
-      "summary": "Radhika Kumari has completed Class 10 but struggles to read even basic words in Hindi",
-      "summary_zh": "Radhika Kumari已经完成了10年级,"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Young Africans hired to play video games for Chinese players",
-      "title_zh": "雇佣非洲年轻人为中国玩家玩电子游戏",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T01:28:36+00:00",
-      "summary": "Online gaming has exploded in popularity across Africa in recent years - and it is now proving to be a way of earning money.",
-      "summary_zh": "网络游戏近年来在非洲各地流行,"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "title_zh": "四名联合国维和人员在叙利亚南部被以色列炮火打死,",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T01:00:52+00:00",
-      "summary": "Wounded Nepalese peacekeepers were transported to Israeli hospitals for treatment",
-      "summary_zh": "受伤的尼泊尔维和人员被送往以色列医院治疗"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "title_zh": "布莱尔渴望与普京建立关系,",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:59:09+00:00",
-      "summary": "Vladimir Putin and Tony Blair outside Downing Street in 2000",
-      "summary_zh": "弗拉基米尔·普京和托尼·布莱尔 2000年在唐宁街外"
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "title_zh": "由俄罗斯培养的弱势女孩毒死乌克兰的士兵",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:30:57+00:00",
       "summary": "Luring soldiers with the prospect of a so-called date is seen as a new type of sabotage by Ukrainian authorities",
-      "summary_zh": "乌克兰当局将诱使有所谓日期的士兵视为一种新型破坏行为"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Latvian security guard jailed for spying for Russia",
-      "title_zh": "拉脱维亚保安因为俄罗斯间谍而入狱",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T22:15:30+00:00",
-      "summary": "Igors Andrejevs was sentenced at Riga City Court on Wednesday",
-      "summary_zh": "伊戈尔斯·安德列耶夫斯星期三在里加市法院被判刑"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "title_zh": "美国最高法院审查E Jean Carroll对特朗普的判决",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T21:50:42+00:00",
-      "summary": "E Jean Carroll is an American journalist, author, and former advice columnist",
-      "summary_zh": "E Jean Carroll是一位美国记者、作家和前咨询专栏作家。"
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "title_zh": "BBC校验了闭路电视录像 显示纽约地铁袭击前的瞬间",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T21:30:21+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-      "title_zh": "数百万迁徙的君主蝴蝶来到墨西哥",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T21:19:43+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "title_zh": "亚历克斯·普雷蒂死时被指控的美国移民特工继续逃避逮捕",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T19:26:16+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "title_zh": "美国检察官重新对演员Timothy Busfield提出性虐待儿童的指控",
-      "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T18:10:29+00:00",
-      "summary": "Prosecutors in the US state of New Mexico have re-filed charges against Emmy-winning actor Timothy Busfield, months after a judge dismissed similar counts.",
-      "summary_zh": "美国新墨西哥州的检察官在一名法官驳回类似指控数月后,再次对获奖演员蒂莫西·布斯菲尔德提出指控."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "title_zh": "佛罗里达夫妇在宠物浣熊 杀死婴儿在托儿所。",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T17:46:06+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "title_zh": "古巴说,它在圣诞节前释放了700多名囚犯。",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T17:45:34+00:00",
-      "summary": "Relatives of prisoners at La Lima prison in Havana were seen arriving on Tuesday to welcome them when they were released",
-      "summary_zh": "我们看到哈瓦那La Lima监狱的囚犯亲属于星期二抵达,迎接他们获释"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "title_zh": "以色列总理谴责“种族主义”在反政府抗议中攻击阿拉伯人的行为。",
-      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:02:12+00:00",
-      "summary": "Thousands of people took part in an anti-government protest in Tel Aviv on Saturday night",
-      "summary_zh": "数以千计的民众参加了在特拉维夫的反政府抗议活动,"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "title_zh": "前高德曼·萨克斯银行家在美国因贿赂加纳官员入狱十年",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T15:46:04+00:00",
-      "summary": "Prosecutors said Asante Kwaku Berko, a US citizen, used his position at Goldman Sachs to cheat the system and enrich himself",
-      "summary_zh": "检察官说,美国公民Asante Kwaku Berko利用他在高盛的职位欺骗了这个系统,并丰富了自己。"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "title_zh": "美国特使Kushner和Witkoff出席最大的乌克兰-俄罗斯囚犯交换会",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:22:58+00:00",
-      "summary": "Witkoff (left) and Kushner (right) speak to reporters as they arrive in Belarus on Wednesday",
-      "summary_zh": "Witkoff(左)和Kushner(右)星期三抵达白俄罗斯时与记者交谈"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "title_zh": "法国全国拉力党对参加奥斯威辛集中营幸存者纪念活动的计划提出批评",
-      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:21:56+00:00",
-      "summary": "Ginette Kolinka was born into a Jewish family in Paris and was deported with members of her family in 1944",
-      "summary_zh": "吉内特·科林卡出生于巴黎的一个犹太家庭,1944年与家人一起被驱逐."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "title_zh": "前俄亥俄州传教士因在海地对儿童实施性虐待被判处33年徒刑",
-      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T13:27:46+00:00",
-      "summary": "Jeriah Mast pictured in 2019 after his sentencing for separate child sex offences against two boys in Ohio",
-      "summary_zh": "Jeriah Mast于2019年在俄亥俄州因针对两名男孩的单独儿童性犯罪被判刑后,"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-      "title_zh": "印度西孟加拉邦被困矿工家庭的“痛苦等待”",
-      "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T11:44:47+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "title_zh": "特朗普关闭G20峰会 说普京想要交易,但泽连斯基没有",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T10:02:36+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "title_zh": "卡加梅因为制裁卢旺达新任矿业部长而回击欧盟",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:38:40+00:00",
-      "summary": "Kagame said the sanctioned minister had not done anything wrong",
-      "summary_zh": "卡加梅说被制裁的部长没有做错什么"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "title_zh": "黎巴嫩政府承诺解除真主党武装,",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T06:09:13+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "title_zh": "在肯尼亚吃炭疽感染的河马肉后死了5人",
-      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T05:41:11+00:00",
-      "summary": "The outbreak in the coastal town of Kilifi began more than a week ago",
-      "summary_zh": "沿海城镇Kilifi的爆发始于一周多前"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-      "title_zh": "复仇者末日:回顾潘·马维尔狂欢重聚",
-      "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T04:54:22+00:00",
-      "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "BBC News",
       "source_lang": "en",
       "title": "G20 exposes rifts between Trump and allies on Russia",
-      "title_zh": "G20揭露特朗普和盟国在俄罗斯问题上的分歧",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T01:44:27+00:00",
       "summary": "This video can not be played",
-      "summary_zh": "无法播放此视频"
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "title_zh": "芭蕾舞帮助内罗毕最大的贫民窟儿童实现梦想",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T00:25:42+00:00",
-      "summary": "In the crowded streets of Nairobi's largest slum, Kibera, where many families struggle to make ends meet, classical ballet offers an unlikely escape.",
-      "summary_zh": "在内罗毕最大的贫民窟基贝拉(Kibera)的拥挤的街道上,许多家庭为维持生计而挣扎,古典芭蕾舞提供了一个不太可能的逃脱."
-    },
-    {
-      "source": "BBC News",
-      "source_lang": "en",
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "title_zh": "他们建了一个两亿元的移民保释帝国 现在他们面临令人不安的虐待指控",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T00:23:55+00:00",
-      "summary": "Warning: This story contains descriptions readers may find distressing",
-      "summary_zh": "警告: 这个故事包含了描述 读者可能会发现令人痛苦"
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
-      "title_zh": "北日本和东日本中心 9天非常不稳定",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
       "published_at": "2026-08-08T14:17:32+00:00",
       "summary": "8日は北日本から西日本にかけての広い範囲で大気の状態が非常に不安定になり、「記録的短時間大雨」の気象防災速報があわせて7回発表されるなど局地的な大雨となりました。9日も大気の状態が非常に不安定になる見…",
-      "summary_zh": "8日,北日本至西日本的气势非常不稳定,\"评分短时暴雨\"天气灾害预防报告等当地暴雨将7次宣布. 9号的大气层非常不稳定..."
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "愛知県内で水難事故相次ぐ 2人死亡",
-      "title_zh": "爱知县两人死亡",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
       "published_at": "2026-08-08T14:06:51+00:00",
       "summary": "",
@@ -307,37 +317,37 @@
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
-      "title_zh": "第13号 效果持续了很长时间. 15号勋的动向是什么?",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
       "published_at": "2026-08-08T12:54:30+00:00",
       "summary": "大型で非常に強い台風13号は、沖縄本島の西の海上を進んでいます。沖縄・奄美では風や雨の影響が長時間続いていて、土砂災害などに厳重な警戒を続けてください。",
-      "summary_zh": "大型且非常坚固的13号喇叭位于冲绳主岛的西海岸. 在冲绳和阿美,风雨的影响持续了很长时间,请继续严重警惕泥沙灾害."
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
-      "title_zh": "一郎在水手比赛中的乐趣",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
       "published_at": "2026-08-08T11:55:50+00:00",
       "summary": "大リーグ、マリナーズなどで活躍し去年アメリカで野球殿堂入りしたイチローさんが、マリナーズの創設50周年を記念したOBによるホームラン競争に参加し、フェンスを越える当たりを連発して多くのファンをわかせま…",
-      "summary_zh": "去年曾是美国棒球馆的一郎,一直活跃于大联盟,船坞等赛事中,参加OB的全垒打比赛,共商船坞成立50周年."
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
-      "title_zh": "熊本地震发生于十年前的地震附近",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
       "published_at": "2026-08-08T11:53:49+00:00",
       "summary": "7月28日に発生した最大震度7の地震は、「日奈久断層帯」のうち、10年前の熊本地震の際に活動した場所と隣り合う領域がずれ動き、発生したとみられることが専門家の分析で分かりました。断層帯には割れ残ってい…",
-      "summary_zh": "地震发生于7月28日,专家分析认为10年前熊本地震期间活跃地点旁边的地区被转移. 断层区..."
+      "summary_zh": "（未翻译/翻译失败）"
     },
     {
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
-      "title_zh": "橄榄球联盟 1名斐济选手死于疑似中暑",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
       "published_at": "2026-08-08T11:29:37+00:00",
       "summary": "",
@@ -347,7 +357,7 @@
       "source": "NHKニュース",
       "source_lang": "ja",
       "title": "「韓国サッカー協会が外国人審判員に性的接待」韓国メディア",
-      "title_zh": "\"韩国足球协会对外国裁判的性娱乐\" 韩国媒体",
+      "title_zh": "（未翻译/翻译失败）",
       "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html",
       "published_at": "2026-08-08T09:38:23+00:00",
       "summary": "",
